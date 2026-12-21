@@ -1,0 +1,10 @@
+Greece	0.668547
+Aristeidis_Grigoriadis	0.549578
+Ioannis_Drymonakos	0.536146
+Greeks	0.535179
+Ioannis_Christou	0.533023
+Hrysopiyi_Devetzi	0.508849
+Iraklion	0.505926
+Greek	0.504062
+Athens_Greece	0.503411
+Heraklio	0.498769
