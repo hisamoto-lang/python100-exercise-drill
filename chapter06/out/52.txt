@@ -1,0 +1,10 @@
+Unites_States	0.787725
+Untied_States	0.754137
+United_Sates	0.740073
+U.S.	0.731077
+theUnited_States	0.640439
+America	0.617841
+UnitedStates	0.616731
+Europe	0.613299
+countries	0.604481
+Canada	0.601907
